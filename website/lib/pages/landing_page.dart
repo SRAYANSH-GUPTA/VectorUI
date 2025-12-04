@@ -23,8 +23,29 @@ class _LandingPageState extends State<LandingPage> with TickerProviderStateMixin
     'Production ready for',
     'Copy and paste for',
     'Highly customizable for',
-    'Zero dependencies for',
+    'Seamless integration for',
     'Open source for',
+    'Lightweight and fast for',
+'Designed with care for',
+'Crafted with Flutter in mind for',
+'Developer-friendly for',
+'Made with simplicity for',
+'Optimized performance for',
+'Powered by modern design for',
+'Perfect building blocks for',
+'Flexible components for',
+'Smooth animations for',
+
+'Built to scale for',
+'Minimal setup for',
+'Ready out-of-the-box for',
+'Inspired by Material You for',
+'Beautifully engineered for',
+'Pixel-perfect widgets for',
+'Code less, build more for',
+'Future-proof UI for',
+'Made to level-up your',
+
   ];
 
   @override
@@ -48,7 +69,7 @@ class _LandingPageState extends State<LandingPage> with TickerProviderStateMixin
   }
 
   void _startTextAnimation() {
-    Future.delayed(const Duration(seconds: 3), () {
+    Future.delayed(const Duration(seconds: 1), () {
       if (mounted) {
         _textController.forward().then((_) {
           setState(() {
@@ -162,40 +183,43 @@ class _LandingPageState extends State<LandingPage> with TickerProviderStateMixin
           // Logo
           Row(
             children: [
-              Container(
-                width: 32,
-                height: 32,
-                decoration: BoxDecoration(
-                  gradient: const LinearGradient(
-                    colors: [Color(0xFF6366F1), Color(0xFF8B5CF6)],
-                  ),
-                  borderRadius: BorderRadius.circular(6),
-                ),
-              ),
+              // Container(
+              //   width: 32,
+              //   height: 32,
+              //   decoration: BoxDecoration(
+              //     gradient: const LinearGradient(
+              //       colors: [Color(0xFF6366F1), Color(0xFF8B5CF6)],
+              //     ),
+              //     borderRadius: BorderRadius.circular(6),
+              //   ),
+              // ),
             ],
           ),
           // Navigation
           Row(
             children: [
-              _buildNavLink('Manifesto', () {}),
-              const SizedBox(width: 40),
-              _buildNavLink('Components', widget.onGetStarted),
-              const SizedBox(width: 40),
+              // _buildNavLink('Manifesto', () {}),
+              // const SizedBox(width: 40),
+              // _buildNavLink('Components', widget.onGetStarted),
+              // const SizedBox(width: 40),
               _buildNavLink('Discover', widget.onGetStarted),
-              const SizedBox(width: 48),
+              const SizedBox(width: 44),
               // Auth buttons
-              Container(
-                padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 10),
-                decoration: BoxDecoration(
-                  borderRadius: BorderRadius.circular(8),
-                  border: Border.all(color: Colors.white.withValues(alpha: 0.15)),
-                ),
-                child: Text(
-                  'Log In',
-                  style: GoogleFonts.inter(
-                    color: Colors.white.withValues(alpha: 0.8),
-                    fontSize: 14,
-                    fontWeight: FontWeight.w500,
+              GestureDetector(
+                onTap: () => {},
+                child: Container(
+                  padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 10),
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(8),
+                    border: Border.all(color: Colors.white.withValues(alpha: 0.15)),
+                  ),
+                  child: Text(
+                    'Github',
+                    style: GoogleFonts.inter(
+                      color: Colors.white.withValues(alpha: 0.8),
+                      fontSize: 14,
+                      fontWeight: FontWeight.w500,
+                    ),
                   ),
                 ),
               ),
@@ -207,7 +231,7 @@ class _LandingPageState extends State<LandingPage> with TickerProviderStateMixin
                   borderRadius: BorderRadius.circular(8),
                 ),
                 child: Text(
-                  'Sign up',
+                  'Pub.Dev',
                   style: GoogleFonts.inter(
                     color: const Color(0xFF0A0A0A),
                     fontSize: 14,
